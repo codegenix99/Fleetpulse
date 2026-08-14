@@ -1,0 +1,6 @@
+{
+  "name": "FleetPulse",
+  "description": "FleetPulse is a premium dispatch and fleet logistics management portal for monitoring active deliveries, driver availability, route dispatch, and historical metrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
